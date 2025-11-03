@@ -1,4 +1,4 @@
-from rkeys import create_rkeys, attach_spine_hash_by_version, get_rkey_path
+from .rkeys import create_rkeys, attach_spine_hash_by_version, get_rkey_path
 
 package_version = "2.0.0"
 
